@@ -1,0 +1,234 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="com.example.wbctdfrontend"
+4    android:versionCode="1"
+5    android:versionName="1.0" >
+6
+7    <uses-sdk
+8        android:minSdkVersion="31"
+9        android:targetSdkVersion="35" />
+10
+11    <uses-permission android:name="android.permission.INTERNET" />
+11-->D:\WBCTD\WBCTD_Frontend\app\src\main\AndroidManifest.xml:4:5-67
+11-->D:\WBCTD\WBCTD_Frontend\app\src\main\AndroidManifest.xml:4:22-64
+12    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+12-->D:\WBCTD\WBCTD_Frontend\app\src\main\AndroidManifest.xml:5:5-79
+12-->D:\WBCTD\WBCTD_Frontend\app\src\main\AndroidManifest.xml:5:22-76
+13    <uses-permission android:name="android.permission.CAMERA" />
+13-->D:\WBCTD\WBCTD_Frontend\app\src\main\AndroidManifest.xml:6:5-65
+13-->D:\WBCTD\WBCTD_Frontend\app\src\main\AndroidManifest.xml:6:22-62
+14    <uses-permission
+14-->D:\WBCTD\WBCTD_Frontend\app\src\main\AndroidManifest.xml:7:5-108
+15        android:name="android.permission.WRITE_EXTERNAL_STORAGE"
+15-->D:\WBCTD\WBCTD_Frontend\app\src\main\AndroidManifest.xml:7:22-78
+16        android:maxSdkVersion="32" />
+16-->D:\WBCTD\WBCTD_Frontend\app\src\main\AndroidManifest.xml:7:79-105
+17    <uses-permission
+17-->D:\WBCTD\WBCTD_Frontend\app\src\main\AndroidManifest.xml:8:5-107
+18        android:name="android.permission.READ_EXTERNAL_STORAGE"
+18-->D:\WBCTD\WBCTD_Frontend\app\src\main\AndroidManifest.xml:8:22-77
+19        android:maxSdkVersion="32" />
+19-->D:\WBCTD\WBCTD_Frontend\app\src\main\AndroidManifest.xml:8:78-104
+20    <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION" />
+20-->D:\WBCTD\WBCTD_Frontend\app\src\main\AndroidManifest.xml:9:5-79
+20-->D:\WBCTD\WBCTD_Frontend\app\src\main\AndroidManifest.xml:9:22-76
+21    <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION" />
+21-->D:\WBCTD\WBCTD_Frontend\app\src\main\AndroidManifest.xml:10:5-81
+21-->D:\WBCTD\WBCTD_Frontend\app\src\main\AndroidManifest.xml:10:22-78
+22
+23    <uses-feature
+23-->[com.google.android.gms:play-services-maps:18.1.0] C:\Users\User1\.gradle\caches\8.10.2\transforms\c45462140d281fc0444a61131c711db1\transformed\jetified-play-services-maps-18.1.0\AndroidManifest.xml:26:5-28:35
+24        android:glEsVersion="0x00020000"
+24-->[com.google.android.gms:play-services-maps:18.1.0] C:\Users\User1\.gradle\caches\8.10.2\transforms\c45462140d281fc0444a61131c711db1\transformed\jetified-play-services-maps-18.1.0\AndroidManifest.xml:27:9-41
+25        android:required="true" />
+25-->[com.google.android.gms:play-services-maps:18.1.0] C:\Users\User1\.gradle\caches\8.10.2\transforms\c45462140d281fc0444a61131c711db1\transformed\jetified-play-services-maps-18.1.0\AndroidManifest.xml:28:9-32
+26
+27    <queries>
+27-->[com.google.android.gms:play-services-maps:18.1.0] C:\Users\User1\.gradle\caches\8.10.2\transforms\c45462140d281fc0444a61131c711db1\transformed\jetified-play-services-maps-18.1.0\AndroidManifest.xml:30:5-34:15
+28
+29        <!-- Needs to be explicitly declared on Android R+ -->
+30        <package android:name="com.google.android.apps.maps" />
+30-->[com.google.android.gms:play-services-maps:18.1.0] C:\Users\User1\.gradle\caches\8.10.2\transforms\c45462140d281fc0444a61131c711db1\transformed\jetified-play-services-maps-18.1.0\AndroidManifest.xml:33:9-64
+30-->[com.google.android.gms:play-services-maps:18.1.0] C:\Users\User1\.gradle\caches\8.10.2\transforms\c45462140d281fc0444a61131c711db1\transformed\jetified-play-services-maps-18.1.0\AndroidManifest.xml:33:18-61
+31    </queries>
+32
+33    <permission
+33-->[androidx.core:core:1.9.0] C:\Users\User1\.gradle\caches\8.10.2\transforms\f5a42fb2f04bb8391f2ad826542a1193\transformed\core-1.9.0\AndroidManifest.xml:22:5-24:47
+34        android:name="com.example.wbctdfrontend.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+34-->[androidx.core:core:1.9.0] C:\Users\User1\.gradle\caches\8.10.2\transforms\f5a42fb2f04bb8391f2ad826542a1193\transformed\core-1.9.0\AndroidManifest.xml:23:9-81
+35        android:protectionLevel="signature" />
+35-->[androidx.core:core:1.9.0] C:\Users\User1\.gradle\caches\8.10.2\transforms\f5a42fb2f04bb8391f2ad826542a1193\transformed\core-1.9.0\AndroidManifest.xml:24:9-44
+36
+37    <uses-permission android:name="com.example.wbctdfrontend.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" />
+37-->[androidx.core:core:1.9.0] C:\Users\User1\.gradle\caches\8.10.2\transforms\f5a42fb2f04bb8391f2ad826542a1193\transformed\core-1.9.0\AndroidManifest.xml:26:5-97
+37-->[androidx.core:core:1.9.0] C:\Users\User1\.gradle\caches\8.10.2\transforms\f5a42fb2f04bb8391f2ad826542a1193\transformed\core-1.9.0\AndroidManifest.xml:26:22-94
+38
+39    <application
+39-->D:\WBCTD\WBCTD_Frontend\app\src\main\AndroidManifest.xml:12:5-38:19
+40        android:allowBackup="true"
+40-->D:\WBCTD\WBCTD_Frontend\app\src\main\AndroidManifest.xml:13:9-35
+41        android:appComponentFactory="androidx.core.app.CoreComponentFactory"
+41-->[androidx.core:core:1.9.0] C:\Users\User1\.gradle\caches\8.10.2\transforms\f5a42fb2f04bb8391f2ad826542a1193\transformed\core-1.9.0\AndroidManifest.xml:28:18-86
+42        android:debuggable="true"
+43        android:extractNativeLibs="false"
+44        android:label="@string/app_name"
+44-->D:\WBCTD\WBCTD_Frontend\app\src\main\AndroidManifest.xml:14:9-41
+45        android:supportsRtl="true"
+45-->D:\WBCTD\WBCTD_Frontend\app\src\main\AndroidManifest.xml:15:9-35
+46        android:testOnly="true"
+47        android:theme="@style/Theme.WBCTD_Frontend"
+47-->D:\WBCTD\WBCTD_Frontend\app\src\main\AndroidManifest.xml:17:9-52
+48        android:usesCleartextTraffic="true" >
+48-->D:\WBCTD\WBCTD_Frontend\app\src\main\AndroidManifest.xml:16:9-44
+49        <meta-data
+49-->D:\WBCTD\WBCTD_Frontend\app\src\main\AndroidManifest.xml:19:9-21:71
+50            android:name="com.google.android.geo.API_KEY"
+50-->D:\WBCTD\WBCTD_Frontend\app\src\main\AndroidManifest.xml:20:13-58
+51            android:value="AIzaSyDkLlXZcwkYSqE3LA8ZMzq_xhAcgFyNRo8" />
+51-->D:\WBCTD\WBCTD_Frontend\app\src\main\AndroidManifest.xml:21:13-68
+52
+53        <activity
+53-->D:\WBCTD\WBCTD_Frontend\app\src\main\AndroidManifest.xml:23:9-30:20
+54            android:name="com.example.wbctdfrontend.SplashActivity"
+54-->D:\WBCTD\WBCTD_Frontend\app\src\main\AndroidManifest.xml:24:13-43
+55            android:exported="true" >
+55-->D:\WBCTD\WBCTD_Frontend\app\src\main\AndroidManifest.xml:25:13-36
+56            <intent-filter>
+56-->D:\WBCTD\WBCTD_Frontend\app\src\main\AndroidManifest.xml:26:13-29:29
+57                <action android:name="android.intent.action.MAIN" />
+57-->D:\WBCTD\WBCTD_Frontend\app\src\main\AndroidManifest.xml:27:17-69
+57-->D:\WBCTD\WBCTD_Frontend\app\src\main\AndroidManifest.xml:27:25-66
+58
+59                <category android:name="android.intent.category.LAUNCHER" />
+59-->D:\WBCTD\WBCTD_Frontend\app\src\main\AndroidManifest.xml:28:17-77
+59-->D:\WBCTD\WBCTD_Frontend\app\src\main\AndroidManifest.xml:28:27-74
+60            </intent-filter>
+61        </activity>
+62        <activity
+62-->D:\WBCTD\WBCTD_Frontend\app\src\main\AndroidManifest.xml:32:9-77
+63            android:name="com.example.wbctdfrontend.Login2Activity"
+63-->D:\WBCTD\WBCTD_Frontend\app\src\main\AndroidManifest.xml:32:19-49
+64            android:exported="false" />
+64-->D:\WBCTD\WBCTD_Frontend\app\src\main\AndroidManifest.xml:32:50-74
+65        <activity
+65-->D:\WBCTD\WBCTD_Frontend\app\src\main\AndroidManifest.xml:33:9-75
+66            android:name="com.example.wbctdfrontend.MainActivity"
+66-->D:\WBCTD\WBCTD_Frontend\app\src\main\AndroidManifest.xml:33:19-47
+67            android:exported="false" />
+67-->D:\WBCTD\WBCTD_Frontend\app\src\main\AndroidManifest.xml:33:48-72
+68        <activity
+68-->D:\WBCTD\WBCTD_Frontend\app\src\main\AndroidManifest.xml:34:9-82
+69            android:name="com.example.wbctdfrontend.GSTINSearchActivity"
+69-->D:\WBCTD\WBCTD_Frontend\app\src\main\AndroidManifest.xml:34:19-54
+70            android:exported="false" />
+70-->D:\WBCTD\WBCTD_Frontend\app\src\main\AndroidManifest.xml:34:55-79
+71        <activity
+71-->D:\WBCTD\WBCTD_Frontend\app\src\main\AndroidManifest.xml:35:9-83
+72            android:name="com.example.wbctdfrontend.DealerDetailActivity"
+72-->D:\WBCTD\WBCTD_Frontend\app\src\main\AndroidManifest.xml:35:19-55
+73            android:exported="false" />
+73-->D:\WBCTD\WBCTD_Frontend\app\src\main\AndroidManifest.xml:35:56-80
+74        <activity
+74-->D:\WBCTD\WBCTD_Frontend\app\src\main\AndroidManifest.xml:36:9-75
+75            android:name="com.example.wbctdfrontend.MapsActivity"
+75-->D:\WBCTD\WBCTD_Frontend\app\src\main\AndroidManifest.xml:36:19-47
+76            android:exported="false" />
+76-->D:\WBCTD\WBCTD_Frontend\app\src\main\AndroidManifest.xml:36:48-72
+77        <activity
+77-->D:\WBCTD\WBCTD_Frontend\app\src\main\AndroidManifest.xml:37:9-80
+78            android:name="com.example.wbctdfrontend.UploadPicActivity"
+78-->D:\WBCTD\WBCTD_Frontend\app\src\main\AndroidManifest.xml:37:19-52
+79            android:exported="false" />
+79-->D:\WBCTD\WBCTD_Frontend\app\src\main\AndroidManifest.xml:37:53-77
+80        <!-- Needs to be explicitly declared on P+ -->
+81        <uses-library
+81-->[com.google.android.gms:play-services-maps:18.1.0] C:\Users\User1\.gradle\caches\8.10.2\transforms\c45462140d281fc0444a61131c711db1\transformed\jetified-play-services-maps-18.1.0\AndroidManifest.xml:39:9-41:40
+82            android:name="org.apache.http.legacy"
+82-->[com.google.android.gms:play-services-maps:18.1.0] C:\Users\User1\.gradle\caches\8.10.2\transforms\c45462140d281fc0444a61131c711db1\transformed\jetified-play-services-maps-18.1.0\AndroidManifest.xml:40:13-50
+83            android:required="false" />
+83-->[com.google.android.gms:play-services-maps:18.1.0] C:\Users\User1\.gradle\caches\8.10.2\transforms\c45462140d281fc0444a61131c711db1\transformed\jetified-play-services-maps-18.1.0\AndroidManifest.xml:41:13-37
+84
+85        <activity
+85-->[com.google.android.gms:play-services-base:18.1.0] C:\Users\User1\.gradle\caches\8.10.2\transforms\1a33f062e9b948b238aa14256cb08805\transformed\jetified-play-services-base-18.1.0\AndroidManifest.xml:20:9-22:45
+86            android:name="com.google.android.gms.common.api.GoogleApiActivity"
+86-->[com.google.android.gms:play-services-base:18.1.0] C:\Users\User1\.gradle\caches\8.10.2\transforms\1a33f062e9b948b238aa14256cb08805\transformed\jetified-play-services-base-18.1.0\AndroidManifest.xml:20:19-85
+87            android:exported="false"
+87-->[com.google.android.gms:play-services-base:18.1.0] C:\Users\User1\.gradle\caches\8.10.2\transforms\1a33f062e9b948b238aa14256cb08805\transformed\jetified-play-services-base-18.1.0\AndroidManifest.xml:22:19-43
+88            android:theme="@android:style/Theme.Translucent.NoTitleBar" />
+88-->[com.google.android.gms:play-services-base:18.1.0] C:\Users\User1\.gradle\caches\8.10.2\transforms\1a33f062e9b948b238aa14256cb08805\transformed\jetified-play-services-base-18.1.0\AndroidManifest.xml:21:19-78
+89
+90        <meta-data
+90-->[com.google.android.gms:play-services-basement:18.1.0] C:\Users\User1\.gradle\caches\8.10.2\transforms\659df711d139de825fbb87f0e7183fad\transformed\jetified-play-services-basement-18.1.0\AndroidManifest.xml:21:9-23:69
+91            android:name="com.google.android.gms.version"
+91-->[com.google.android.gms:play-services-basement:18.1.0] C:\Users\User1\.gradle\caches\8.10.2\transforms\659df711d139de825fbb87f0e7183fad\transformed\jetified-play-services-basement-18.1.0\AndroidManifest.xml:22:13-58
+92            android:value="@integer/google_play_services_version" />
+92-->[com.google.android.gms:play-services-basement:18.1.0] C:\Users\User1\.gradle\caches\8.10.2\transforms\659df711d139de825fbb87f0e7183fad\transformed\jetified-play-services-basement-18.1.0\AndroidManifest.xml:23:13-66
+93
+94        <provider
+94-->[androidx.emoji2:emoji2:1.2.0] C:\Users\User1\.gradle\caches\8.10.2\transforms\d4304a90058e2b4e2683fe08ddb2fda2\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:24:9-32:20
+95            android:name="androidx.startup.InitializationProvider"
+95-->[androidx.emoji2:emoji2:1.2.0] C:\Users\User1\.gradle\caches\8.10.2\transforms\d4304a90058e2b4e2683fe08ddb2fda2\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:25:13-67
+96            android:authorities="com.example.wbctdfrontend.androidx-startup"
+96-->[androidx.emoji2:emoji2:1.2.0] C:\Users\User1\.gradle\caches\8.10.2\transforms\d4304a90058e2b4e2683fe08ddb2fda2\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:26:13-68
+97            android:exported="false" >
+97-->[androidx.emoji2:emoji2:1.2.0] C:\Users\User1\.gradle\caches\8.10.2\transforms\d4304a90058e2b4e2683fe08ddb2fda2\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:27:13-37
+98            <meta-data
+98-->[androidx.emoji2:emoji2:1.2.0] C:\Users\User1\.gradle\caches\8.10.2\transforms\d4304a90058e2b4e2683fe08ddb2fda2\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:29:13-31:52
+99                android:name="androidx.emoji2.text.EmojiCompatInitializer"
+99-->[androidx.emoji2:emoji2:1.2.0] C:\Users\User1\.gradle\caches\8.10.2\transforms\d4304a90058e2b4e2683fe08ddb2fda2\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:30:17-75
+100                android:value="androidx.startup" />
+100-->[androidx.emoji2:emoji2:1.2.0] C:\Users\User1\.gradle\caches\8.10.2\transforms\d4304a90058e2b4e2683fe08ddb2fda2\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:31:17-49
+101            <meta-data
+101-->[androidx.lifecycle:lifecycle-process:2.6.1] C:\Users\User1\.gradle\caches\8.10.2\transforms\962584999af9f75fb9a7075bf0b16c5c\transformed\jetified-lifecycle-process-2.6.1\AndroidManifest.xml:29:13-31:52
+102                android:name="androidx.lifecycle.ProcessLifecycleInitializer"
+102-->[androidx.lifecycle:lifecycle-process:2.6.1] C:\Users\User1\.gradle\caches\8.10.2\transforms\962584999af9f75fb9a7075bf0b16c5c\transformed\jetified-lifecycle-process-2.6.1\AndroidManifest.xml:30:17-78
+103                android:value="androidx.startup" />
+103-->[androidx.lifecycle:lifecycle-process:2.6.1] C:\Users\User1\.gradle\caches\8.10.2\transforms\962584999af9f75fb9a7075bf0b16c5c\transformed\jetified-lifecycle-process-2.6.1\AndroidManifest.xml:31:17-49
+104            <meta-data
+104-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\User1\.gradle\caches\8.10.2\transforms\ae8a4132012967ad7ad96309e111798b\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:29:13-31:52
+105                android:name="androidx.profileinstaller.ProfileInstallerInitializer"
+105-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\User1\.gradle\caches\8.10.2\transforms\ae8a4132012967ad7ad96309e111798b\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:30:17-85
+106                android:value="androidx.startup" />
+106-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\User1\.gradle\caches\8.10.2\transforms\ae8a4132012967ad7ad96309e111798b\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:31:17-49
+107        </provider>
+108
+109        <receiver
+109-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\User1\.gradle\caches\8.10.2\transforms\ae8a4132012967ad7ad96309e111798b\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:34:9-52:20
+110            android:name="androidx.profileinstaller.ProfileInstallReceiver"
+110-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\User1\.gradle\caches\8.10.2\transforms\ae8a4132012967ad7ad96309e111798b\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:35:13-76
+111            android:directBootAware="false"
+111-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\User1\.gradle\caches\8.10.2\transforms\ae8a4132012967ad7ad96309e111798b\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:36:13-44
+112            android:enabled="true"
+112-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\User1\.gradle\caches\8.10.2\transforms\ae8a4132012967ad7ad96309e111798b\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:37:13-35
+113            android:exported="true"
+113-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\User1\.gradle\caches\8.10.2\transforms\ae8a4132012967ad7ad96309e111798b\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:38:13-36
+114            android:permission="android.permission.DUMP" >
+114-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\User1\.gradle\caches\8.10.2\transforms\ae8a4132012967ad7ad96309e111798b\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:39:13-57
+115            <intent-filter>
+115-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\User1\.gradle\caches\8.10.2\transforms\ae8a4132012967ad7ad96309e111798b\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:40:13-42:29
+116                <action android:name="androidx.profileinstaller.action.INSTALL_PROFILE" />
+116-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\User1\.gradle\caches\8.10.2\transforms\ae8a4132012967ad7ad96309e111798b\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:41:17-91
+116-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\User1\.gradle\caches\8.10.2\transforms\ae8a4132012967ad7ad96309e111798b\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:41:25-88
+117            </intent-filter>
+118            <intent-filter>
+118-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\User1\.gradle\caches\8.10.2\transforms\ae8a4132012967ad7ad96309e111798b\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:43:13-45:29
+119                <action android:name="androidx.profileinstaller.action.SKIP_FILE" />
+119-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\User1\.gradle\caches\8.10.2\transforms\ae8a4132012967ad7ad96309e111798b\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:44:17-85
+119-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\User1\.gradle\caches\8.10.2\transforms\ae8a4132012967ad7ad96309e111798b\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:44:25-82
+120            </intent-filter>
+121            <intent-filter>
+121-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\User1\.gradle\caches\8.10.2\transforms\ae8a4132012967ad7ad96309e111798b\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:46:13-48:29
+122                <action android:name="androidx.profileinstaller.action.SAVE_PROFILE" />
+122-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\User1\.gradle\caches\8.10.2\transforms\ae8a4132012967ad7ad96309e111798b\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:47:17-88
+122-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\User1\.gradle\caches\8.10.2\transforms\ae8a4132012967ad7ad96309e111798b\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:47:25-85
+123            </intent-filter>
+124            <intent-filter>
+124-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\User1\.gradle\caches\8.10.2\transforms\ae8a4132012967ad7ad96309e111798b\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:49:13-51:29
+125                <action android:name="androidx.profileinstaller.action.BENCHMARK_OPERATION" />
+125-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\User1\.gradle\caches\8.10.2\transforms\ae8a4132012967ad7ad96309e111798b\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:50:17-95
+125-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\User1\.gradle\caches\8.10.2\transforms\ae8a4132012967ad7ad96309e111798b\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:50:25-92
+126            </intent-filter>
+127        </receiver>
+128    </application>
+129
+130</manifest>

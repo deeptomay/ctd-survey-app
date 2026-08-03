@@ -1,0 +1,54 @@
+[
+    {
+        "merged": "C:\\Users\\User1\\.gradle\\daemon\\8.10.2\\com.example.wbctdfrontend.app-debug-35:\\layout_activity_login2.xml.flat",
+        "source": "C:\\Users\\User1\\.gradle\\daemon\\8.10.2\\com.example.wbctdfrontend.app-main-37:\\layout\\activity_login2.xml"
+    },
+    {
+        "merged": "C:\\Users\\User1\\.gradle\\daemon\\8.10.2\\com.example.wbctdfrontend.app-debug-35:\\layout_activity_maps.xml.flat",
+        "source": "C:\\Users\\User1\\.gradle\\daemon\\8.10.2\\com.example.wbctdfrontend.app-main-37:\\layout\\activity_maps.xml"
+    },
+    {
+        "merged": "com.example.wbctdfrontend.app-debug-35:/layout_activity_login2.xml.flat",
+        "source": "com.example.wbctdfrontend.app-main-37:/layout/activity_login2.xml"
+    },
+    {
+        "merged": "C:\\Users\\User1\\.gradle\\daemon\\8.10.2\\com.example.wbctdfrontend.app-debug-35:\\drawable_bg_abstract_blur.xml.flat",
+        "source": "C:\\Users\\User1\\.gradle\\daemon\\8.10.2\\com.example.wbctdfrontend.app-main-37:\\drawable\\bg_abstract_blur.xml"
+    },
+    {
+        "merged": "C:\\Users\\User1\\.gradle\\daemon\\8.10.2\\com.example.wbctdfrontend.app-debug-35:\\layout_activity_dealer_detail.xml.flat",
+        "source": "C:\\Users\\User1\\.gradle\\daemon\\8.10.2\\com.example.wbctdfrontend.app-main-37:\\layout\\activity_dealer_detail.xml"
+    },
+    {
+        "merged": "com.example.wbctdfrontend.app-debug-35:/layout_activity_upload_pic.xml.flat",
+        "source": "com.example.wbctdfrontend.app-main-37:/layout/activity_upload_pic.xml"
+    },
+    {
+        "merged": "C:\\Users\\User1\\.gradle\\daemon\\8.10.2\\com.example.wbctdfrontend.app-debug-35:\\layout_activity_splash.xml.flat",
+        "source": "C:\\Users\\User1\\.gradle\\daemon\\8.10.2\\com.example.wbctdfrontend.app-main-37:\\layout\\activity_splash.xml"
+    },
+    {
+        "merged": "com.example.wbctdfrontend.app-debug-35:/layout_activity_dealer_detail.xml.flat",
+        "source": "com.example.wbctdfrontend.app-main-37:/layout/activity_dealer_detail.xml"
+    },
+    {
+        "merged": "C:\\Users\\User1\\.gradle\\daemon\\8.10.2\\com.example.wbctdfrontend.app-debug-35:\\drawable_otp_box_bg.xml.flat",
+        "source": "C:\\Users\\User1\\.gradle\\daemon\\8.10.2\\com.example.wbctdfrontend.app-main-37:\\drawable\\otp_box_bg.xml"
+    },
+    {
+        "merged": "com.example.wbctdfrontend.app-debug-35:/layout_activity_gstinsearch.xml.flat",
+        "source": "com.example.wbctdfrontend.app-main-37:/layout/activity_gstinsearch.xml"
+    },
+    {
+        "merged": "C:\\Users\\User1\\.gradle\\daemon\\8.10.2\\com.example.wbctdfrontend.app-debug-35:\\layout_activity_upload_pic.xml.flat",
+        "source": "C:\\Users\\User1\\.gradle\\daemon\\8.10.2\\com.example.wbctdfrontend.app-main-37:\\layout\\activity_upload_pic.xml"
+    },
+    {
+        "merged": "C:\\Users\\User1\\.gradle\\daemon\\8.10.2\\com.example.wbctdfrontend.app-debug-35:\\layout_activity_main.xml.flat",
+        "source": "C:\\Users\\User1\\.gradle\\daemon\\8.10.2\\com.example.wbctdfrontend.app-main-37:\\layout\\activity_main.xml"
+    },
+    {
+        "merged": "C:\\Users\\User1\\.gradle\\daemon\\8.10.2\\com.example.wbctdfrontend.app-debug-35:\\layout_activity_gstinsearch.xml.flat",
+        "source": "C:\\Users\\User1\\.gradle\\daemon\\8.10.2\\com.example.wbctdfrontend.app-main-37:\\layout\\activity_gstinsearch.xml"
+    }
+]
